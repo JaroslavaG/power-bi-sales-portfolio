@@ -1,0 +1,42 @@
+{
+  "name": "Teal minimal 2026",
+  "dataColors": ["#14B8A6", "#16232E", "#D85A30", "#94A8B8", "#0D9488", "#5EEAD4", "#E8998D", "#476579"],
+  "foreground": "#16232E",
+  "background": "#FFFFFF",
+  "tableAccent": "#14B8A6",
+  "good": "#0D9488",
+  "bad": "#D85A30",
+  "neutral": "#94A8B8",
+  "textClasses": {
+    "title": { "color": "#16232E", "fontSize": 12, "fontFace": "Segoe UI Semibold" },
+    "label": { "color": "#3D4F5E", "fontSize": 10, "fontFace": "Segoe UI" },
+    "callout": { "color": "#16232E", "fontSize": 20, "fontFace": "Segoe UI Semibold" },
+    "header": { "color": "#16232E", "fontSize": 11, "fontFace": "Segoe UI Semibold" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+        "background": [{ "show": true, "transparency": 100 }],
+        "border": [{ "show": false }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#16232E" } }, "fontSize": 11, "fontFamily": "Segoe UI Semibold", "alignment": "left" }],
+        "dropShadow": [{ "show": false }]
+    } },
+    "slicer": { "*": {
+        "items": [{ "fontColor": { "solid": { "color": "#3D4F5E" } }, "background": { "solid": { "color": "#FFFFFF" } } }],
+        "header": [{ "show": true, "fontColor": { "solid": { "color": "#16232E" } }, "textSize": 10 }]
+    } },
+    "tableEx": { "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#16232E" } }, "fontSize": 10 }],
+        "grid": [{ "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#E2E8EE" } }, "gridVertical": false, "rowPadding": 4 }],
+        "values": [{ "fontColorPrimary": { "solid": { "color": "#3D4F5E" } }, "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "backColorSecondary": { "solid": { "color": "#F4F6F8" } } }]
+    } },
+    "pivotTable": { "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#16232E" } }, "fontSize": 10 }],
+        "rowHeaders": [{ "fontColor": { "solid": { "color": "#16232E" } } }],
+        "grid": [{ "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#E2E8EE" } }, "rowPadding": 4 }]
+    } },
+    "card": { "*": {
+        "labels": [{ "color": { "solid": { "color": "#16232E" } }, "fontSize": 20 }],
+        "categoryLabels": [{ "show": true, "color": { "solid": { "color": "#6B7A88" } }, "fontSize": 10 }]
+    } }
+  }
+}
